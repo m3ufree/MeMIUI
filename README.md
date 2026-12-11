@@ -5,9 +5,9 @@
 ## Состав
 - `MiStyleLauncher.apk` — лаунчер в стиле MIUI (страничная сетка 4×5 без меню приложений, оранжевый акцент, точки-индикаторы страниц, пилюля поиска Google)
 - `launcher/` — исходники лаунчера (чистый Android SDK, без зависимостей)
-- `MiStyleGSI-v1.0-arm64-ab-gapps.7z.*` — образ system.img (Android 12 + GApps: Play Маркет, Play Services) с вшитым лаунчером, MIUI-стиль boot-анимацией и брендингом, разбитый на части по 95 МБ
+- `MiStyleGSI-v1.0-arm64-ab-gapps.7z` — образ одним файлом (Android 12 + GApps: Play Маркет, Play Services) с вшитым лаунчером, MIUI-стиль boot-анимацией и брендингом (Git LFS). Части `.part-01…10` — запасной вариант, если LFS недоступен по квоте
 
-## Склейка образа
+## Склейка образа (только для запасных частей)
 ```bash
 cat MiStyleGSI-v1.0-arm64-ab-gapps.7z.part-* > MiStyleGSI-v1.0-arm64-ab-gapps.7z
 ```
